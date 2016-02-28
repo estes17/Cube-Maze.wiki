@@ -4,9 +4,7 @@
 **About the Game:**
 
 •You control a pink ball on a cube with all of its surfaces covered in a maze.
-
 •The goal of the game is to navigate the ball through the maze and reach the green finish post located somewhere on the cube.
-
 •By rotating the cube you can cause the ball to roll and with the proper rotation you can direct it through the maze.
 
 **Getting Started:**
